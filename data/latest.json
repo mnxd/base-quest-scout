@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T17:28:26.303684+00:00",
+  "generatedAt": "2026-12-02T22:43:31.647676+00:00",
   "mode": "readonly_public_sources_only",
   "safetyBoundary": "No gas / no signature / no submit",
   "closedLoop": [
@@ -55,9 +55,10 @@
         "final Dashboard Register submit"
       ],
       "evidence": [
-        "Base Dashboard Returning user? Continue with Coinbase Wallet (previously Base Account). Base Dashboard Sign in to track your impact on Base. Sign In OR Continue with Coinbase Wallet We'll create an account for you if you don't already have one. Loading Support Terms Privacy",
-        "your impact on Base. Sign In OR Continue with Coinbase Wallet We'll create an account for you if you don't already have one. Loading Support Terms Privacy",
-        "Base Dashboard Returning user? Continue with Coinbase Wallet (previously Base Account). Base Dashboard Sign in to track your impact on Base. Sign In OR Continue with Coinbase Wallet We'll create an account for you if you"
+        "Base Dashboard Returning user? Continue with Coinbase Wallet (previously Base Account). Base Dashboard Sign in to track your impact on Base. Sign In OR Continue with Coinbase Wallet Loading We'll create an account for you if you don't already have one. Loading Support Terms",
+        "Base Dashboard Returning user? Continue with Coinbase Wallet (previously Base Account). Base Dashboard Sign in to track your impact on Base. Sign In OR Continue with Coinbase Wallet Loading We'll create an account for you if you don't already have one. Loading Support Terms Privacy",
+        "pact on Base. Sign In OR Continue with Coinbase Wallet Loading We'll create an account for you if you don't already have one. Loading Support Terms Privacy",
+        "Base Dashboard Returning user? Continue with Coinbase Wallet (previously Base Account). Base Dashboard Sign in to track your impact on Base. Sign In OR Continue with Coinbase Wallet Loading We'll create an account for yo"
       ]
     },
     {
@@ -256,7 +257,8 @@
             "leaderboard",
             "read",
             "guide",
-            "base"
+            "base",
+            "testnet"
           ]
         }
       ],
