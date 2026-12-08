@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:54:31.004977+00:00",
+  "generatedAt": "2026-12-08T11:51:54.968733+00:00",
   "mode": "readonly_public_sources_only",
   "safetyBoundary": "No gas / no signature / no submit",
   "closedLoop": [
@@ -226,9 +226,9 @@
             "transaction",
             "transactions",
             "gas",
+            "claim",
             "payout",
-            "payment",
-            "lp"
+            "payment"
           ]
         },
         {
@@ -313,9 +313,7 @@
             "register",
             "submit",
             "account",
-            "builder code",
-            "rewards",
-            "reward"
+            "builder code"
           ]
         },
         {
