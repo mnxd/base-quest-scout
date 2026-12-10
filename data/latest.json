@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:53:22.570393+00:00",
+  "generatedAt": "2026-12-10T15:22:54.735444+00:00",
   "mode": "readonly_public_sources_only",
   "safetyBoundary": "No gas / no signature / no submit",
   "closedLoop": [
@@ -55,10 +55,10 @@
         "final Dashboard Register submit"
       ],
       "evidence": [
-        "Base Dashboard Returning user? Continue with Coinbase Wallet (previously Base Account). Base Dashboard Sign in to track your impact on Base. Sign In OR Continue with Coinbase Wallet Loading We'll create an account for you if you don't already have one. Loading Support Terms",
-        "Base Dashboard Returning user? Continue with Coinbase Wallet (previously Base Account). Base Dashboard Sign in to track your impact on Base. Sign In OR Continue with Coinbase Wallet Loading We'll create an account for you if you don't already have one. Loading Support Terms Privacy",
-        "pact on Base. Sign In OR Continue with Coinbase Wallet Loading We'll create an account for you if you don't already have one. Loading Support Terms Privacy",
-        "Base Dashboard Returning user? Continue with Coinbase Wallet (previously Base Account). Base Dashboard Sign in to track your impact on Base. Sign In OR Continue with Coinbase Wallet Loading We'll create an account for yo"
+        "Base Dashboard Returning user? Continue with Coinbase Wallet (previously Base Account). Base Dashboard Sign in to track your impact on Base. Sign In OR Continue with Coinbase Wallet Loading We'll create an account for you if you don't already have one. Base Dashboard Sign i",
+        "Base Dashboard Returning user? Continue with Coinbase Wallet (previously Base Account). Base Dashboard Sign in to track your impact on Base. Sign In OR Continue with Coinbase Wallet Loading We'll create an account for you if you don't already have one. Base Dashboard Sign in to track your impact on Base. Loading We'll cre",
+        "Base Dashboard Returning user? Continue with Coinbase Wallet (previously Base Account). Base Dashboard Sign in to track your impact on Base. Sign In OR Continue with Coinbase Wallet Loading We'll create an account for you if you don't already have one. Base Dashboard Sign in to track your impact o",
+        "pact on Base. Sign In OR Continue with Coinbase Wallet Loading We'll create an account for you if you don't already have one. Base Dashboard Sign in to track your impact on Base. Loading We'll create an account for you if you don't already have one. Support Terms Privacy"
       ]
     },
     {
