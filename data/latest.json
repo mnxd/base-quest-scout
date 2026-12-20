@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:24:54.366011+00:00",
+  "generatedAt": "2026-12-20T06:20:01.244719+00:00",
   "mode": "readonly_public_sources_only",
   "safetyBoundary": "No gas / no signature / no submit",
   "closedLoop": [
@@ -342,9 +342,9 @@
         "final Dashboard Register submit"
       ],
       "evidence": [
-        "rver, never in client-side code const PRIVATE_KEY_ERROR = \"Set PRIVATE_KEY to a valid 32-byte 0x-prefixed hex private key.\" ; const privateKey = process.env.PRIVATE_KEY; if (!privateKey || !/^0x[0-9a-fA-F]{64}$/.test(privateKey)) { throw new Error(PRIVATE_KEY_ERROR); } let account: ReturnType< typeof privateKeyToAccount>; try {",
-        "hain (step 3). Record the transaction hash and the action it performs in your app (for example, mint, swap or deposit) at submit time. The hash is what links an in-app action to its onchain outcome. resolve-call-bundle.ts const { id } = await provider.request({ method: \"wallet_sendCalls\" , params: [{ version: \"2.0.0\" , chainId:",
-        "eipt onchain (step 3). Record the transaction hash and the action it performs in your app (for example, mint, swap or deposit) at submit time. The hash is what links an in-app action to its onchain outcome. resolve-call-bundle.ts const { id } = await provider.request({ method: \"wallet_sendCalls\" , params: [{ version: \"2.0.0\" , c",
+        "rver, never in client-side code const PRIVATE_KEY_ERROR = \"Set PRIVATE_KEY to a valid 32-byte 0x-prefixed hex private key.\" ; const privateKey = process . env . PRIVATE_KEY ; if ( ! privateKey || ! / ^ 0x [ 0-9a-fA-F ] {64} $ / . test ( privateKey )) { throw new Error ( PRIVATE_KEY_ERROR ); } let account : ReturnType < typeof pr",
+        "hain (step 3). Record the transaction hash and the action it performs in your app (for example, mint, swap or deposit) at submit time. The hash is what links an in-app action to its onchain outcome. resolve-call-bundle.ts const { id } = await provider . request ({ method: \"wallet_sendCalls\" , params: [{ version: \"2.0.0\" , chainI",
+        "eipt onchain (step 3). Record the transaction hash and the action it performs in your app (for example, mint, swap or deposit) at submit time. The hash is what links an in-app action to its onchain outcome. resolve-call-bundle.ts const { id } = await provider . request ({ method: \"wallet_sendCalls\" , params: [{ version: \"2.0.0\"",
         "s before exploring further. Skip to main content Assistant Responses are generated using AI and may contain mistakes. Base Documentation home page Search... ⌘ K Ask Assistant ⌘ I GitHub Support Dashboard Dashboard Search... Navigation Builder Codes Builder Codes for App Developers Get Started Build on Base Specifications SDKs &"
       ]
     },
